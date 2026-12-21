@@ -1,0 +1,11 @@
+name,use,E_GPa,nu,rho_kg_m3,alpha_1e6_per_K,strength_MPa,bending,note
+CFRP laminate,frame,150,0.30,1800,-0.74,,,prototype tube of the paper
+Aluminum 6061-T6,frame,68.9,0.33,2700,23.6,,,nominal handbook value
+Stainless steel 304,frame,193,0.29,8000,17.3,,,nominal handbook value
+Polycarbonate,frame,2.4,0.37,1200,65,,,nominal handbook value
+Kevlar cable,cable,70,0.35,1440,-2.0,2000,wire,prototype cable of the paper
+Aramid cord,cable,70,0.35,1440,-2.0,2000,cord,nominal handbook value
+UHMWPE cord,cable,100,0.35,975,-12,2500,cord,nominal handbook value
+Phosphor bronze wire,cable,110,0.34,8860,17.8,550,wire,nominal handbook value
+Stainless steel wire,cable,193,0.29,8000,17.3,1000,wire,nominal handbook value
+Copper wire,cable,117,0.34,8960,16.5,250,wire,nominal handbook value
